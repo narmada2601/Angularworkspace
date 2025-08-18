@@ -1,4 +1,4 @@
-<p>registration-form </p>
+<h1>Registration-form </h1>
 
 <div>
     
@@ -11,8 +11,40 @@
       
             <label for="confirm_password"><b>Confirm Password</b></label>
          <input type="password" name="confirm_password" required>
+
+         <label for="role">Select Role:</label><br>
+
+        <select id="role" name="role" [(ngModel)]="selectedRole">
+            <option value="user">User</option>
+             <option value="admin">Administrator</option>
+              <option value="guest">Guest</option>
+             
+        </select>
+          <p>You selected: {{ selectedRole }}</p>
+      <p>Gender:</p>
+<label>
+        <input type="radio" name="gender" value="male" [(ngModel)]="gender">  Male
+        <input type="radio" name="gender" value="female" [(ngModel)]="gender"> Female
+        <input type="radio" name="gender" value="other" [(ngModel)]="gender">Other
+</label>
+  <br>
+<label for="address">Address</label>
+<textarea placeholder="Enter your address" rows="4" name="address"[(ngModel)]="address"></textarea>
+
       
- <button  (click)="registerAccount($event)">Register </button>
-        </div>
+<label for="status">select status:</label>
+<select id="status"name="status"[(ngModel)]="status">
+        <option value="active">Active</option>
+         <option value="Inactive">InActive</option>
+          <option value="pending">Pending</option>
+         <p [ngStyle]="getStatus()">Current status: {{ status }}</p>
+</select>
+      
+ <button  (click)="registerAccount()"(mouseover)="changecolor()"
+         [ngStyle]="{
+            'background-color':bc
+         }">
+         Register </button>
+       
     
-</div>
+

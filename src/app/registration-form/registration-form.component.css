@@ -2,7 +2,7 @@
    padding: 15px;
 }
 
-input[type=text], input[type=password] {
+input[type=text], input[type=password]{
    width: 100%;
    padding: 10px 20px;
    margin: 10px 0;
@@ -12,11 +12,35 @@ input[type=text], input[type=password] {
 }
 
 button {
-   background-color: rgb(102, 102, 209);
+   background-color: rgb(25, 77, 20);
    color: white;
    padding: 15px 20px;
    margin: 10px 0;
    border: none;
    cursor: pointer;
    width: 100%;
+}
+
+h1{
+   text-align:center;
+   background-color: bisque;
+}
+input[type="radio"] {
+   display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  accent-color: #007bff; /* modern color for radio buttons */
+  cursor: pointer;
+  text-decoration:solid;
+}
+textarea {
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical; /* allow vertical resizing only */
+  width: 100%; /* full width */
+  box-sizing: border-box; /* prevent overflow */
 }

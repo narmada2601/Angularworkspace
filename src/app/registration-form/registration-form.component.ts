@@ -6,9 +6,42 @@ import { Component } from '@angular/core';
   styleUrls: ['./registration-form.component.css']
 })
 export class RegistrationFormComponent {
- registerAccount(e: Event) {
-      e.preventDefault();
-      alert('The form submission is done');
+  isRegistered = false;
+
+   selectedRole: string = 'user'; 
+   gender:string=" ";
+address:string="";
+
+status: string = 'active';
+
+getStatus()
+      {
+        if (this.status === 'active') 
+          {
+              return { color: 'green', 'font-weight': 'bold' };
+         }
+          else if (this.status === 'pending')
+             {
+                  return { color: 'orange', 'font-weight': 'normal' };
+            } 
+            else {
+                 return { color: 'red', 'font-weight': 'normal' };
+                  }
+         }
+   
+ registerAccount() {
+     
+    
       
-}
-}
+      }
+      bc="blue";
+      changecolor()
+      {
+        this.bc="red";
+      }
+      
+  
+      }      
+     
+
+

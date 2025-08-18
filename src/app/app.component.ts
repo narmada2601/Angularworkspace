@@ -7,8 +7,11 @@ import { Component } from '@angular/core';
 })
 export class AppComponent {
   title = 'login';
-  AppregisterAccount($event:any)
-  {
-    console.log("trigger");
-  }
+
+  // AppregisterAccount($event:any)
+  // {
+  //   console.log("trigger");
+  // }
+  selectedRole: string = 'user';
+
 }
